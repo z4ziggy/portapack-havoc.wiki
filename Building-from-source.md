@@ -101,7 +101,7 @@ python --version
 Clone the repository and let gcc do the work:
 
 ```
-git clone https://github.com/furrtek/portapack-havoc.git
+git clone https://github.com/z4ziggy/portapack-havoc.git
 cd portapack-havoc
 git submodule update --init --recursive
 ```

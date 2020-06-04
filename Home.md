@@ -20,7 +20,7 @@ The top bar is always present. From left to right, it shows:
 * The [[sleep]] button.
 * The SD card status.
 
-![PortaPack-Havoc main menu screenshot](https://github.com/furrtek/portapack-havoc/blob/master/doc/mainmenu.png)
+![PortaPack-Havoc main menu screenshot](https://github.com/z4ziggy/portapack-havoc/blob/master/doc/mainmenu.png)
 
 # App/mode specifics
 

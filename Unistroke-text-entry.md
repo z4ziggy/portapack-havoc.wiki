@@ -2,7 +2,7 @@ UPDATE: This is disabled right now, as it takes quite a lot of firmware space an
 
 Unistroke is a touchscreen text entry method requiring only one stroke per letter. Here is the alphabet reference:
 
-![Unistroke alphabet](https://github.com/furrtek/portapack-havoc/blob/master/doc/unistroke.png)
+![Unistroke alphabet](https://github.com/z4ziggy/portapack-havoc/blob/master/doc/unistroke.png)
 
 Red is the stroke, the black dot is the stroke's starting point, the gray lines are just there to help learning.
 

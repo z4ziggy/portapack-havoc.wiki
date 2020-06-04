@@ -8,7 +8,7 @@ Required:
 * [CMake 2.8.9 or newer](https://cmake.org/download/)
 * [dfu-util 0.7 or 0.8](http://dfu-util.sourceforge.net)
 
-[[Build the binary image|Building from source]] (or use the provided binary [here](https://github.com/furrtek/portapack-havoc/blob/master/firmware/portapack-h1-havoc.bin)):
+[[Build the binary image|Building from source]] (or use the provided binary [here](https://github.com/z4ziggy/portapack-havoc/blob/master/firmware/portapack-h1-havoc.bin)):
 
 Put your HackRF in DFU mode (keep the DFU button pressed and click on the reset button). Flash the HackRF with the new firmware:
 

@@ -1,4 +1,4 @@
-![PWM RSSI output icon](https://github.com/furrtek/portapack-havoc/blob/master/doc/pwmrssi.png)
+![PWM RSSI output icon](https://github.com/z4ziggy/portapack-havoc/blob/master/doc/pwmrssi.png)
 
 This is a huge kludge. It was written in a rush for very crude automatic direction finding.
 

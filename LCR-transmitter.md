@@ -4,5 +4,5 @@ Basically a Bell202 transmitter with special string formatting.
 
 It works quite well.
 
-![PortaPack-Havoc main menu screenshot](https://github.com/furrtek/portapack-havoc/blob/master/doc/pj2.jpg)
-![PortaPack-Havoc main menu screenshot](https://github.com/furrtek/portapack-havoc/blob/master/doc/pj1.jpg)
+![PortaPack-Havoc main menu screenshot](https://github.com/z4ziggy/portapack-havoc/blob/master/doc/pj2.jpg)
+![PortaPack-Havoc main menu screenshot](https://github.com/z4ziggy/portapack-havoc/blob/master/doc/pj1.jpg)

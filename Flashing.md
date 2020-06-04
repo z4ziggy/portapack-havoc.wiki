@@ -14,7 +14,7 @@ Put your HackRF in DFU mode (keep the DFU button pressed and click on the reset 
 
     make program
 
-Alternatively, the HackRF may be flashed using the HackRF mode from PortaPack's menu:
+Alternatively, the HackRF may be flashed by selecting 'HackRF mode' on PortaPack's main menu, and run:
 
     hackrf_spiflash -w portapack-h1-havoc.bin
 
